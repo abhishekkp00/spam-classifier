@@ -1,0 +1,13 @@
+//all ignored files and folders are listed here
+node_modules/
+dist/
+build/
+.env
+.DS_Store
+*.log
+*.tmp
+.idea/
+.vscode/
+*.bak
+*.swp
+*.swo   
